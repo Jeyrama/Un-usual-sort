@@ -36,3 +36,5 @@ function unusualSort(arrayOfChars) {
     return diff ? diff : typeof a == 'number' ? -1 : 1;
   });
 }
+
+// or
