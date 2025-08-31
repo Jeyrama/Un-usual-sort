@@ -38,3 +38,17 @@ function unusualSort(arrayOfChars) {
 }
 
 // or
+
+function compare(a, b) {
+  if (typeof a === 'string' && parseInt(a) === b) {
+      return 1;
+  } else {
+      return a - b;
+  }
+}
+
+function unusualSort(arr) {
+  let letters = arr.filter(function (i) {return isNaN(i);}).sort();
+  let digets = arr.filter(function (i) {return !isNaN(i);}).sort(compare);
+  return letters.concat(digets);
+}
